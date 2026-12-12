@@ -13,26 +13,26 @@
         <div class="shadow-bottom"></div>
         <div class="main-menu-content">
             <ul class="navigation navigation-main" id="main-menu-navigation" data-menu="menu-navigation">
-                    <li class=" nav-item"><a class="d-flex align-items-center"><i data-feather="home"></i><span class="menu-title text-truncate" data-i18n="user">Tableau de bord</span></a>
+                    <li class=" nav-item"><a class="d-flex align-items-center"><i data-feather="home"></i><span class="menu-title text-truncate" data-i18n="user">{{ __('Tableau de bord') }}</span></a>
                         <ul class="menu-content">
-                            <li id="Demarrage"><a class="d-flex align-items-center" href="{{route('demarrage')}}"><i data-feather="circle"></i><span class="menu-item">Démarrage</span></a>
+                            <li id="Demarrage"><a class="d-flex align-items-center" href="{{route('demarrage')}}"><i data-feather="circle"></i><span class="menu-item">{{ __("Démarrage") }}</span></a>
                             </li>
-                            <li id="MonAbonnement"><a class="d-flex align-items-center" href="{{route('mon_abonnement')}}"><i data-feather="circle"></i><span class="menu-item">Mon abonnement</span></a>
+                            <li id="MonAbonnement"><a class="d-flex align-items-center" href="{{route('mon_abonnement')}}"><i data-feather="circle"></i><span class="menu-item">{{ __("Mon abonnement") }}</span></a>
                             </li>
-                            <li id="Parametres"><a class="d-flex align-items-center" href="{{route('parametres.edit')}}"><i data-feather="circle"></i><span class="menu-item">Paramètres</span></a>
+                            <li id="Parametres"><a class="d-flex align-items-center" href="{{route('parametres.edit')}}"><i data-feather="circle"></i><span class="menu-item">{{ __("Paramètres") }}</span></a>
                             </li>
-                            <li id="Journal"><a class="d-flex align-items-center" href="{{route('journal')}}"><i data-feather="circle"></i><span class="menu-item">Journal d'activité</span></a>
+                            <li id="Journal"><a class="d-flex align-items-center" href="{{route('journal')}}"><i data-feather="circle"></i><span class="menu-item">{{ __("Journal d'activité") }}</span></a>
                             </li>
-                            <li id="Acceuil"><a class="d-flex align-items-center" href="{{route('home')}}"><i data-feather="circle"></i><span class="menu-item" data-i18n="eCommerce">Statistiques</span></a>
+                            <li id="Acceuil"><a class="d-flex align-items-center" href="{{route('home')}}"><i data-feather="circle"></i><span class="menu-item" data-i18n="eCommerce">{{ __('Statistiques') }}</span></a>
                             </li>
                             {{-- <li id="Notifications"><a class="d-flex align-items-center" href="{{route('notification.index')}}"><i data-feather="circle"></i><span class="menu-item" data-i18n="eCommerce">Notifications</span></a>
                             </li> --}}
                         </ul>
                     </li>
                 </li>
-                <li class=" navigation-header">Utilitaires<i data-feather="more-horizontal"></i>
+                <li class=" navigation-header">{{ __('Utilitaires') }}<i data-feather="more-horizontal"></i>
                 </li>
-                <li id="CommandesListe" class="nav-item"><a href="{{route('commandes.index')}}" class="d-flex align-items-center"><i data-feather='shopping-cart'></i><span class="menu-title text-truncate" data-i18n="user">Commandes</span></a>
+                <li id="CommandesListe" class="nav-item"><a href="{{route('commandes.index')}}" class="d-flex align-items-center"><i data-feather='shopping-cart'></i><span class="menu-title text-truncate" data-i18n="user">{{ __('Commandes') }}</span></a>
                 </li>
                 <li class=" navigation-header"><i data-feather="more-horizontal"></i>
             </ul>
