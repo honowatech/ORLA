@@ -169,8 +169,6 @@ class UsersController extends Controller
 
             return redirect()->route('home.client');
         }
-    // Seul le profil du compte connecté peut être modifié.
-    $id = Auth()->user()->id;
     $noms = $request->input('noms');
     $prenoms = $request->input('prenoms');
     $email = $request->input('email');
@@ -231,7 +229,7 @@ class UsersController extends Controller
 
             return redirect()->route('home.client');
         }
-    $commande = $this->commandeDuCoursier($id);
+    $commande = Commandes::findOrFail($id);
 
     $activity = new Activity;
     $activity->lien = route('Coursiercommandes.show',$id);

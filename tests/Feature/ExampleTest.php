@@ -7,8 +7,13 @@ use Tests\TestCase;
 
 class ExampleTest extends TestCase
 {
-    public function test_la_page_de_connexion_s_affiche(): void
+    /**
+     * A basic test example.
+     */
+    public function test_the_application_returns_a_successful_response(): void
     {
-        $this->get('/login')->assertOk();
+        $response = $this->get('/');
+
+        $response->assertStatus(200);
     }
 }

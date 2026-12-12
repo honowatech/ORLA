@@ -5,7 +5,6 @@ namespace App\Http\Controllers\Admin;
 use App\Models\users\Users;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
-use Illuminate\Support\Str;
 use App\Models\typeUtilisateur\TypeUtilisateur;
 use Illuminate\Http\Request;
 
@@ -183,14 +182,9 @@ class PasswordController extends Controller
             return redirect()->route('home.client');
         }
     $utilisateur = Users::findOrFail($id);
-    $this->protegerSuperAdmin($utilisateur->id_type_utilisateur);
-    // Mot de passe aléatoire, affiché une seule fois à l'administrateur.
-    $mot_de_passe = Str::password(12, symbols: false);
-    $utilisateur->password = Hash::make($mot_de_passe);
+    $utilisateur->password = Hash::make('11111111');
     $utilisateur->save();
-    $message = "Mot de passe réinitialisé avec <b class='text-success'> Succès.</b><br>"
-      ."Nouveau mot de passe de ".e($utilisateur->noms)." : <b class='user-select-all'>".e($mot_de_passe)."</b><br>"
-      ."<small>Communiquez-le à l'utilisateur : il ne sera plus affiché.</small>";
+    $message = "Mot de passe réinitialisé avec <b class='text-success'> Succès.</b>";
     session()->flash('message',$message);
     return redirect()->back();
     }

@@ -260,10 +260,10 @@ class ZoneController extends Controller
       $zone = Zone::findOrFail($id);
       if ($zone->statut == 0) {
         $zone->statut = 1;
-        $message = e($zone->libelle)." Activé(e) <b class='text-success'> Succès.</b>";
+        $message = $zone->libelle." Activé(e) <b class='text-success'> Succès.</b>";
       }else{
         $zone->statut = 0;
-        $message = e($zone->libelle)." Desactivé(e) <b class='text-success'> Succès.</b>";
+        $message = $zone->libelle." Desactivé(e) <b class='text-success'> Succès.</b>";
       }
       $zone->save();
       session()->flash('message',$message);
