@@ -13,15 +13,15 @@
         <div class="shadow-bottom"></div>
         <div class="main-menu-content">
             <ul class="navigation navigation-main mt-1" id="main-menu-navigation" data-menu="menu-navigation">
-                <li id="Acceuil"><a class="d-flex align-items-center" href="{{route('home')}}"><i data-feather="home"></i><span class="menu-item" data-i18n="eCommerce">Acceuil</span></a>
+                <li id="Acceuil"><a class="d-flex align-items-center" href="{{route('home')}}"><i data-feather="home"></i><span class="menu-item" data-i18n="eCommerce">{{ __('Acceuil') }}</span></a>
                 </li>
-                <li class="mt-1 nav-item"><a class="d-flex align-items-center"><i data-feather='user'></i><span class="menu-title text-truncate" data-i18n="user">Compte</span></a>
+                <li class="mt-1 nav-item"><a class="d-flex align-items-center"><i data-feather='user'></i><span class="menu-title text-truncate" data-i18n="user">{{ __('Compte') }}</span></a>
                     <ul class="menu-content">
-                        <li id="Profil"><a class="d-flex align-items-center" href="{{route('Coursierusers.show',Auth::user()->id)}}"><i data-feather="calendar"></i><span class="menu-item">Profil</span></a>
+                        <li id="Profil"><a class="d-flex align-items-center" href="{{route('Coursierusers.show',Auth::user()->id)}}"><i data-feather="calendar"></i><span class="menu-item">{{ __('Profil') }}</span></a>
                         </li>
-                        <li id="Editer"><a class="d-flex align-items-center" href="{{route('Coursierusers.edit',Auth::user()->id)}}"><i data-feather="edit-2"></i><span class="menu-item">Editer</span></a>
+                        <li id="Editer"><a class="d-flex align-items-center" href="{{route('Coursierusers.edit',Auth::user()->id)}}"><i data-feather="edit-2"></i><span class="menu-item">{{ __('Editer') }}</span></a>
                         </li>
-                        <li id="password"><a class="d-flex align-items-center" href="{{route('Coursierpassword.index')}}"><i data-feather='lock'></i><span class="menu-item">Mot de passe</span></a>
+                        <li id="password"><a class="d-flex align-items-center" href="{{route('Coursierpassword.index')}}"><i data-feather='lock'></i><span class="menu-item">{{ __('Mot de passe') }}</span></a>
                         </li>
                     </ul>
                 <li class=" navigation-header"><i data-feather="more-horizontal"></i></li>

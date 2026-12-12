@@ -13,6 +13,9 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
+// Interface language switch (FR / EN)
+Route::get('/lang/{locale}', [App\Http\Controllers\LocaleController::class, 'switch'])->name('lang.switch');
+
 ///////////////////////////////////////////////////////////// Super Admin
 // Pages d'abonnement et paiement : toujours pour l'entreprise de l'utilisateur connecté
 Route::middleware(['auth', 'entreprise'])->group(function() {
